@@ -57,6 +57,7 @@ Per Rulebook Section 7.2:
 - **No AI-generated imagery or video** is used in this prototype.
 - **Third-party assets:** Google Fonts (Atkinson Hyperlegible, Noto Sans Bengali). No other
   external libraries, APIs, or datasets are used.
+- Our tech-stack plan : The backend uses FastAPI, with Docker and GitHub Actions, hosted in Singapore, and our data is stored in PostgreSQL through Supabase. For AI, we use OpenRouter with zero-data-retention providers only, so children's data stays protected. We choose open-source models instead of ChatGPT, Claude or Gemini, because they are strong enough for our tasks and much cheaper to run, so each child gets personalised practice at a price families can afford; with bKash or SSLCommerz for paid plans later. 
 
 ## Round 3 (build phase)
 
