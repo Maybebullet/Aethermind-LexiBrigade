@@ -21,7 +21,7 @@ API integration, audio capture, or AI/ML code here.
 
 | File | Purpose |
 | :--- | :--- |
-| `index.html` | Landing — hero, start button, age bands, the gap, free/paid access, closing choice |
+| `index.html` | Landing — hero with the condensed problem statement, start button, age bands, free/paid access, closing choice |
 | `screening.html` | Free early check — five word sets per language, what the check measures, domains covered, sample indicator summary |
 | `how-it-works.html` | The five-step journey in detail, plus what runs underneath each step |
 | `therapy.html` | Learning support — profile selects, adaptive vs. manual plan, a practice block, parent/teacher reporting |

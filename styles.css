@@ -225,6 +225,24 @@ a {
   background: var(--paper-2);
 }
 
+.hero__more {
+  margin-top: 1.3rem;
+  font-size: 0.9rem;
+}
+
+.hero__more a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.1rem;
+}
+
+.hero__more a:hover,
+.hero__more a:focus-visible {
+  color: var(--teal);
+  border-bottom-color: var(--teal);
+}
+
 .proto-note {
   margin-top: 2.2rem;
   font-size: 0.85rem;
@@ -559,6 +577,35 @@ a {
 
 .notice strong {
   display: inline;
+}
+
+/* Screening: sample activity leads the page */
+
+.sample-head {
+  padding: clamp(2.2rem, 4.5vw, 3.4rem) 0 clamp(2rem, 4vw, 2.8rem);
+  border-bottom: 1px solid var(--rule);
+}
+
+.sample-head h1 {
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  max-width: 18ch;
+}
+
+.sample-head .lede {
+  margin-top: 1rem;
+  max-width: 62ch;
+}
+
+.sample-head .sample {
+  margin-top: 2.2rem;
+}
+
+.sample-head .notice {
+  margin-top: 2rem;
+}
+
+.sample-head .stepper {
+  margin-top: 1.5rem;
 }
 
 /* Stepper */
