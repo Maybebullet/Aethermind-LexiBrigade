@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How it works — OkkhorSathi</title>
+  <meta name="description" content="The five-step OkkhorSathi journey, from registration to learning support, and what runs underneath each step." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap site-head__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">OkkhorSathi</span>
+        <span class="brand__bn" lang="bn">অক্ষরসাথী</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="screening.html">Screening</a>
+        <a href="how-it-works.html" aria-current="page">How it works</a>
+        <a href="therapy.html">Learning support</a>
+        <a href="sdg.html">Impact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="page-head">
+        <p class="eyebrow">The journey</p>
+        <h1>How OkkhorSathi works, step by step.</h1>
+        <p class="lede">
+          Five steps take a family from a first concern to a practice plan. Each step has
+          one job: collect a little information, show it plainly, and hand over something
+          useful.
+        </p>
+
+        <p class="notice">
+          <strong>Round 1 static preview.</strong> This page describes the intended flow.
+          Accounts, audio capture, scoring, and plan generation are built during the
+          10-day phase from December 11, 2026.
+        </p>
+      </div>
+
+      <section class="section">
+        <p class="section__label"><b>01</b> The five steps</p>
+
+        <ol class="steps-detail">
+          <li>
+            <span class="steps-detail__num">1</span>
+            <div>
+              <h3>Register</h3>
+              <p>
+                A parent or teacher creates a profile in about two minutes: the child's age,
+                grade, and the language the child reads at home. No clinical history is needed
+                to begin, and no school referral is required.
+              </p>
+              <p class="steps-detail__note">
+                <strong>What the family sees:</strong> one short setup screen, plus a plain
+                statement that this is a screening indicator, not a diagnosis.
+              </p>
+            </div>
+          </li>
+
+          <li>
+            <span class="steps-detail__num">2</span>
+            <div>
+              <h3>Select</h3>
+              <p>
+                Age band and language decide which activity set is served. A four-year-old
+                gets pre-reading items — rhyme, sound matching, picture naming. A ten-year-old
+                gets decoding, spelling, and a short fluency passage. Bangla and English are
+                weighted equally by default, and either can be prioritised.
+              </p>
+              <p class="steps-detail__note">
+                <strong>What the family sees:</strong> what will be asked, roughly how long it
+                takes, and a single choice of language mix.
+              </p>
+            </div>
+          </li>
+
+          <li>
+            <span class="steps-detail__num">3</span>
+            <div>
+              <h3>Screen</h3>
+              <p>
+                The child works through a handful of items drawn from five domains: background
+                and family history, phonological awareness, letter–sound knowledge, rapid
+                naming, and reading, spelling and memory. Read-aloud items use nonsense words
+                and Bangla mark pairs, so memorised sight words cannot mask a decoding problem.
+              </p>
+              <p class="steps-detail__note">
+                <strong>What the family sees:</strong> steady progress through the set, with no
+                score shown mid-way. The session stays under fifteen minutes.
+              </p>
+            </div>
+          </li>
+
+          <li>
+            <span class="steps-detail__num">4</span>
+            <div>
+              <h3>Understand</h3>
+              <p>
+                Responses become a per-domain summary in plain language, naming the specific
+                sounds or marks that caused hesitation. Wording avoids pass/fail framing and
+                never uses a diagnostic label. Where a domain looks typical, the summary says so.
+              </p>
+              <p class="steps-detail__note">
+                <strong>What the family sees:</strong> what looked comfortable, what looked
+                harder, and one suggested next step — including when to seek a professional
+                assessment.
+              </p>
+            </div>
+          </li>
+
+          <li>
+            <span class="steps-detail__num">5</span>
+            <div>
+              <h3>Support</h3>
+              <p>
+                The summary feeds a structured practice plan: short multisensory blocks,
+                sequenced from easier to harder, in the chosen language mix. Sessions combine
+                sound, sight, and writing, so the same pattern is practised three ways. As
+                accuracy and pace change, the next session changes with them.
+              </p>
+              <p class="steps-detail__note">
+                <strong>What the family sees:</strong> a week of 10–15 minute sessions, a short
+                progress note, and a one-page summary a teacher can use.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <p class="section__label"><b>02</b> What runs underneath</p>
+        <h2>Three things happen behind the screens.</h2>
+
+        <div class="cols">
+          <div>
+            <h3>Reading signals, not recordings</h3>
+            <p>
+              Read-aloud items are processed for timing and error features — pause length per
+              word, letter reversals, attempts at a syllable, and rapid naming speed. The
+              design goal is to keep the useful signals and not retain raw audio by default.
+            </p>
+          </div>
+          <div>
+            <h3>Adaptive sequencing</h3>
+            <p>
+              The practice planner reads the error pattern, not just a total score. If Bangla
+              <span lang="bn">ই-কার</span> placement is unstable but letter naming is solid, the
+              plan skips letter drills and starts with mark placement. This is rule-based domain
+              logic, not a chat prompt in front of a language model.
+            </p>
+          </div>
+        </div>
+
+        <p class="section__intro" style="margin-top: 1.4rem;">
+          Both are scoped for the build phase. The Round 1 prototype deliberately contains
+          none of this code — only the interface that will host it.
+        </p>
+      </section>
+
+      <section class="closing">
+        <div class="closing__inner">
+          <div>
+            <h2>See the first step.</h2>
+            <p>The free check preview shows the activity sets and the summary a parent receives.</p>
+          </div>
+          <div class="actions actions--tight">
+            <a class="action action--primary" href="screening.html">
+              <span class="action__label">Open the free check</span>
+              <span class="action__note">Bangla and English</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap site-foot__inner">
+      <div>
+        <p class="site-foot__brand">OkkhorSathi <span lang="bn">অক্ষরসাথী</span></p>
+        <p>Screening is not a diagnosis. Results should guide families towards appropriate professional assessment when needed.</p>
+      </div>
+      <div class="site-foot__meta">
+        <p>Team LexiBrigade · Aethermind 2026</p>
+        <p>Round 1 static frontend prototype · MIT licensed</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

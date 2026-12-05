@@ -19,8 +19,9 @@
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="screening.html">Screening</a>
+        <a href="how-it-works.html">How it works</a>
         <a href="therapy.html" aria-current="page">Learning support</a>
-        <a href="index.html#journey">How it works</a>
+        <a href="sdg.html">Impact</a>
       </nav>
     </div>
   </header>
@@ -29,11 +30,7 @@
     <div class="wrap">
       <div class="page-head">
         <p class="eyebrow">Paid tier · Preview</p>
-        <h1>Support that follows the child, not a fixed worksheet.</h1>
-        <p class="lede">
-          Short, structured practice blocks in Bangla and English. Each block targets the
-          specific marks, sounds, or reading habits the learner is getting stuck on.
-        </p>
+        <h1>Support that caters to the child.</h1>
 
         <p class="notice">
           <strong>Round 1 static preview.</strong> Accounts, saved progress, and live plan
@@ -45,20 +42,41 @@
       <section class="section">
         <p class="section__label"><b>01</b> Profile</p>
         <h2>Who the plan is for.</h2>
+        <p class="section__intro">
+          Choose the age, the language mix, and how many sessions fit the week. The plan
+          and activity difficulty follow those answers.
+        </p>
 
-        <div class="setup">
-          <div>
-            <p class="setup__key">Learner</p>
-            <p class="setup__val">Age 9 <small>Grade 4</small></p>
-          </div>
-          <div>
-            <p class="setup__key">Language focus</p>
-            <p class="setup__val">Bangla and English <small>Equal priority</small></p>
-          </div>
-          <div>
-            <p class="setup__key">Plan</p>
-            <p class="setup__val">Family practice plan <small>4 sessions per week</small></p>
-          </div>
+        <div class="form-row">
+          <label class="form-field" for="child-age">
+            <span class="form-field__label">Child's age</span>
+            <select id="child-age" name="child-age">
+              <option>4–5 years</option>
+              <option>6–7 years</option>
+              <option selected>8–9 years</option>
+              <option>10–12 years</option>
+              <option>13+ years</option>
+            </select>
+          </label>
+
+          <label class="form-field" for="language-focus">
+            <span class="form-field__label">Language focus</span>
+            <select id="language-focus" name="language-focus">
+              <option selected>Bangla and English equally</option>
+              <option>Bangla focus</option>
+              <option>English focus</option>
+            </select>
+          </label>
+
+          <label class="form-field" for="sessions-week">
+            <span class="form-field__label">Sessions per week</span>
+            <select id="sessions-week" name="sessions-week">
+              <option>2 sessions</option>
+              <option>3 sessions</option>
+              <option selected>4 sessions</option>
+              <option>5 sessions</option>
+            </select>
+          </label>
         </div>
       </section>
 
@@ -80,7 +98,6 @@
             <label for="mode-manual">Choose a focus</label>
           </div>
 
-          <!-- Adaptive -->
           <div class="switch__panel panel-auto">
             <div class="rationale">
               <h3>Why this plan was suggested</h3>
@@ -127,7 +144,6 @@
             </ol>
           </div>
 
-          <!-- Manual -->
           <div class="switch__panel panel-manual">
             <p class="section__intro" style="margin-top: 0;">
               Focus areas a parent or teacher can choose directly. Each one is a structured
@@ -190,7 +206,7 @@
             <div class="tiles">
               <span class="tile tile--bn" lang="bn">ক</span>
               <span class="tile--eq">+</span>
-              <span class="tile tile--bn" lang="bn">ি</span>
+              <span class="tile tile--bn tile--mark" lang="bn">ি</span>
               <span class="tile--eq">=</span>
               <span class="tile tile--out tile--bn" lang="bn">কি</span>
             </div>
@@ -230,11 +246,15 @@
       <section class="closing">
         <div class="closing__inner">
           <div>
-            <h2>Support is the second step.</h2>
-            <p>If you have not checked yet, the free screening comes first.</p>
+            <h2>Screening comes first.</h2>
+            <p>
+              Unless your child has already been assessed by a professional, start with the
+              free screening. It shows which sounds, marks, and reading habits need practice,
+              so the plan is built on evidence instead of guesswork.
+            </p>
           </div>
           <div class="actions actions--tight">
-            <a class="action action--quiet" href="screening.html">
+            <a class="action action--primary" href="screening.html">
               <span class="action__label">Go to the free check</span>
               <span class="action__note">Bangla and English</span>
             </a>

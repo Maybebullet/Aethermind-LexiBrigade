@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Free early check — OkkhorSathi</title>
-  <meta name="description" content="A free, age-adaptive dyslexia risk screening preview in Bangla and English. Non-diagnostic indicator summary with recommended next steps." />
+  <meta name="description" content="A free, age-adaptive dyslexia risk screening preview in Bangla and English. Five word sets, what the check measures, and a non-diagnostic indicator summary." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet" />
@@ -19,8 +19,9 @@
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="screening.html" aria-current="page">Screening</a>
+        <a href="how-it-works.html">How it works</a>
         <a href="therapy.html">Learning support</a>
-        <a href="index.html#journey">How it works</a>
+        <a href="sdg.html">Impact</a>
       </nav>
     </div>
   </header>
@@ -29,11 +30,10 @@
     <div class="wrap">
       <div class="page-head">
         <p class="eyebrow">Free · No account needed to preview</p>
-        <h1>A short check, pitched to the learner's age.</h1>
+        <h1>Read aloud. Then look at what we measure.</h1>
         <p class="lede">
-          Five activity domains, chosen for the child's age band and language.
-          The result is an indicator summary — a starting point for a conversation,
-          not a label.
+          One short activity at a time, in the language the child reads. Pick a word set
+          below and see the kind of signals the full check records.
         </p>
 
         <p class="notice">
@@ -52,8 +52,244 @@
       </div>
 
       <section class="section">
-        <p class="section__label"><b>01</b> Learner setup</p>
+        <p class="section__label"><b>01</b> Sample activity</p>
+        <h2>Five word sets, two scripts.</h2>
+        <p class="section__intro">
+          Switch language, then move through sets 1–5. Each set targets a different
+          decoding pattern, so a child cannot rely on memorised words.
+        </p>
+
+        <div class="sample">
+          <div>
+            <fieldset class="switch">
+              <legend class="visually-hidden">Choose the activity language</legend>
+              <input type="radio" name="lang" id="lang-en" checked />
+              <input type="radio" name="lang" id="lang-bn" />
+
+              <div class="switch__tabs">
+                <label for="lang-en">English set</label>
+                <label for="lang-bn" lang="bn">বাংলা সেট</label>
+              </div>
+
+              <!-- English sets -->
+              <div class="switch__panel panel-en">
+                <fieldset class="sets">
+                  <legend class="visually-hidden">Choose an English word set</legend>
+                  <input type="radio" name="en-set" id="en-set-1" checked />
+                  <input type="radio" name="en-set" id="en-set-2" />
+                  <input type="radio" name="en-set" id="en-set-3" />
+                  <input type="radio" name="en-set" id="en-set-4" />
+                  <input type="radio" name="en-set" id="en-set-5" />
+
+                  <div class="sets__bar">
+                    <label for="en-set-1">1</label>
+                    <label for="en-set-2">2</label>
+                    <label for="en-set-3">3</label>
+                    <label for="en-set-4">4</label>
+                    <label for="en-set-5">5</label>
+                  </div>
+
+                  <div class="prompt set set--en-1">
+                    <p class="prompt__label">Set 1 · Short vowel blending</p>
+                    <ul class="prompt__words">
+                      <li>sab</li>
+                      <li>mig</li>
+                      <li>nop</li>
+                      <li>tud</li>
+                      <li>feg</li>
+                    </ul>
+                    <p class="prompt__note">
+                      Short vowels with simple consonants. Nothing here can be memorised
+                      as a sight word.
+                    </p>
+                    <span class="mock-btn">Start listening — preview only</span>
+                  </div>
+
+                  <div class="prompt set set--en-2">
+                    <p class="prompt__label">Set 2 · Consonant blends</p>
+                    <ul class="prompt__words">
+                      <li>blap</li>
+                      <li>dreb</li>
+                      <li>quib</li>
+                      <li>flim</li>
+                      <li>spom</li>
+                    </ul>
+                    <p class="prompt__note">
+                      Two consonants together — the pattern children most often guess at
+                      from the first letter alone.
+                    </p>
+                    <span class="mock-btn">Start listening — preview only</span>
+                  </div>
+
+                  <div class="prompt set set--en-3">
+                    <p class="prompt__label">Set 3 · Digraphs</p>
+                    <ul class="prompt__words">
+                      <li>shob</li>
+                      <li>thap</li>
+                      <li>chib</li>
+                      <li>whag</li>
+                      <li>phim</li>
+                    </ul>
+                    <p class="prompt__note">
+                      Letter pairs that make a single sound: sh, th, ch, wh, ph.
+                    </p>
+                    <span class="mock-btn">Start listening — preview only</span>
+                  </div>
+
+                  <div class="prompt set set--en-4">
+                    <p class="prompt__label">Set 4 · Vowel teams</p>
+                    <ul class="prompt__words">
+                      <li>faip</li>
+                      <li>meeb</li>
+                      <li>soat</li>
+                      <li>groub</li>
+                      <li>plaim</li>
+                    </ul>
+                    <p class="prompt__note">
+                      Vowel teams that change the sound of the word entirely.
+                    </p>
+                    <span class="mock-btn">Start listening — preview only</span>
+                  </div>
+
+                  <div class="prompt set set--en-5">
+                    <p class="prompt__label">Set 5 · Longer words</p>
+                    <ul class="prompt__words">
+                      <li>blanter</li>
+                      <li>crepode</li>
+                      <li>mistab</li>
+                      <li>provent</li>
+                      <li>scandic</li>
+                    </ul>
+                    <p class="prompt__note">
+                      Longer made-up words that need syllable-by-syllable decoding, not
+                      whole-word recognition.
+                    </p>
+                    <span class="mock-btn">Start listening — preview only</span>
+                  </div>
+                </fieldset>
+              </div>
+
+              <!-- Bangla sets -->
+              <div class="switch__panel panel-bn">
+                <fieldset class="sets">
+                  <legend class="visually-hidden">বাংলা শব্দ সেট বেছে নিন</legend>
+                  <input type="radio" name="bn-set" id="bn-set-1" checked />
+                  <input type="radio" name="bn-set" id="bn-set-2" />
+                  <input type="radio" name="bn-set" id="bn-set-3" />
+                  <input type="radio" name="bn-set" id="bn-set-4" />
+                  <input type="radio" name="bn-set" id="bn-set-5" />
+
+                  <div class="sets__bar">
+                    <label for="bn-set-1">১</label>
+                    <label for="bn-set-2">২</label>
+                    <label for="bn-set-3">৩</label>
+                    <label for="bn-set-4">৪</label>
+                    <label for="bn-set-5">৫</label>
+                  </div>
+
+                  <div class="prompt set set--bn-1">
+                    <p class="prompt__label" lang="bn">সেট ১ · কার-চিহ্ন</p>
+                    <ul class="prompt__words prompt__words--bn" lang="bn">
+                      <li>কি / কী</li>
+                      <li>কু / কূ</li>
+                      <li>বি / বী</li>
+                      <li>তু / তূ</li>
+                      <li>কে / কৈ</li>
+                    </ul>
+                    <p class="prompt__note" lang="bn">
+                      একই ব্যঞ্জনে আলাদা কার — উচ্চারণ ও অবস্থান মেলানো।
+                    </p>
+                    <span class="mock-btn" lang="bn">শোনা শুরু করুন — শুধু প্রিভিউ</span>
+                  </div>
+
+                  <div class="prompt set set--bn-2">
+                    <p class="prompt__label" lang="bn">সেট ২ · মিল ও অমিল বর্ণ</p>
+                    <ul class="prompt__words prompt__words--bn" lang="bn">
+                      <li>ব / র / ক</li>
+                      <li>ত / থ</li>
+                      <li>দ / ধ</li>
+                      <li>প / ফ</li>
+                      <li>স / শ</li>
+                    </ul>
+                    <p class="prompt__note" lang="bn">
+                      দেখতে কাছাকাছি অক্ষর — চেনা, নাম দেওয়া, আর গুলিয়ে না ফেলা।
+                    </p>
+                    <span class="mock-btn" lang="bn">শোনা শুরু করুন — শুধু প্রিভিউ</span>
+                  </div>
+
+                  <div class="prompt set set--bn-3">
+                    <p class="prompt__label" lang="bn">সেট ৩ · যুক্তাক্ষর</p>
+                    <ul class="prompt__words prompt__words--bn" lang="bn">
+                      <li>ক্ষ</li>
+                      <li>ন্ত</li>
+                      <li>ম্প</li>
+                      <li>স্ক</li>
+                      <li>ষ্ট</li>
+                    </ul>
+                    <p class="prompt__note" lang="bn">
+                      যুক্তাক্ষর ভেঙে ধ্বনি বের করা — বাংলা পড়ার সবচেয়ে কঠিন ধাপ।
+                    </p>
+                    <span class="mock-btn" lang="bn">শোনা শুরু করুন — শুধু প্রিভিউ</span>
+                  </div>
+
+                  <div class="prompt set set--bn-4">
+                    <p class="prompt__label" lang="bn">সেট ৪ · মাত্রা</p>
+                    <ul class="prompt__words prompt__words--bn" lang="bn">
+                      <li>বই / বউ</li>
+                      <li>কর / কার</li>
+                      <li>বল / বাল</li>
+                      <li>দল / দাল</li>
+                      <li>কম / কাম</li>
+                    </ul>
+                    <p class="prompt__note" lang="bn">
+                      মাত্রা বদলালে অর্থ বদলায় — শব্দজোড়ার পার্থক্য ধরা।
+                    </p>
+                    <span class="mock-btn" lang="bn">শোনা শুরু করুন — শুধু প্রিভিউ</span>
+                  </div>
+
+                  <div class="prompt set set--bn-5">
+                    <p class="prompt__label" lang="bn">সেট ৫ · শব্দ ও বানান</p>
+                    <ul class="prompt__words prompt__words--bn" lang="bn">
+                      <li>বিদ্যালয়</li>
+                      <li>শিক্ষক</li>
+                      <li>বাংলাদেশ</li>
+                      <li>স্বাধীনতা</li>
+                      <li>আন্তর্জাতিক</li>
+                    </ul>
+                    <p class="prompt__note" lang="bn">
+                      পরিচিত শব্দের বানান ও সিলেবল ভাগ — পড়া আর লেখা একসাথে।
+                    </p>
+                    <span class="mock-btn" lang="bn">শোনা শুরু করুন — শুধু প্রিভিউ</span>
+                  </div>
+                </fieldset>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="measure">
+            <h3>What the working version measures</h3>
+            <ul>
+              <li><strong>Word-level pause duration</strong> before and inside each attempt.</li>
+              <li><strong>Letter reversals</strong> such as b/d and p/q, or visually similar Bangla letters.</li>
+              <li><strong>Decoding attempts</strong> — sounding out versus guessing from shape.</li>
+              <li><strong>Kar-mark and conjunct handling</strong> in Bangla, where composition errors show up.</li>
+              <li><strong>Rapid naming speed</strong> on a short familiar-item set.</li>
+            </ul>
+            <p class="prompt__note" style="margin-top: 1rem;">
+              In the full check these signals are recorded per item and summarised per
+              domain — never as a single pass/fail score.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="section__label"><b>02</b> Before the activity</p>
         <h2>Age and language shape the activity set.</h2>
+        <p class="section__intro">
+          In the working product these are chosen once, before screening starts, and the
+          activity set adjusts to the answers.
+        </p>
 
         <div class="setup">
           <div>
@@ -72,90 +308,12 @@
       </section>
 
       <section class="section">
-        <p class="section__label"><b>02</b> Sample activity</p>
-        <h2>Read aloud, then look at what the full version measures.</h2>
-        <p class="section__intro">
-          Switch between the Bangla and English sets. Both are treated with equal weight in
-          the screening profile.
-        </p>
-
-        <fieldset class="switch">
-          <legend class="visually-hidden">Choose the activity language</legend>
-          <input type="radio" name="lang" id="lang-en" checked />
-          <input type="radio" name="lang" id="lang-bn" />
-
-          <div class="switch__tabs">
-            <label for="lang-en">English set</label>
-            <label for="lang-bn" lang="bn">বাংলা সেট</label>
-          </div>
-
-          <!-- English -->
-          <div class="switch__panel panel-en">
-            <div class="activity">
-              <div class="prompt">
-                <p class="prompt__label">Read each word aloud</p>
-                <ul class="prompt__words">
-                  <li>blap</li>
-                  <li>dreb</li>
-                  <li>pob</li>
-                  <li>quib</li>
-                  <li>flim</li>
-                </ul>
-                <p class="prompt__note">
-                  These are made-up words. A child cannot rely on memory here, so the
-                  activity shows how letter–sound rules are actually applied.
-                </p>
-                <span class="mock-btn">Start listening — preview only</span>
-              </div>
-
-              <div class="measure">
-                <h3>What the working version measures</h3>
-                <ul>
-                  <li><strong>Word-level pause duration</strong> between attempts and within a word.</li>
-                  <li><strong>Letter reversals</strong> such as b/d and p/q mixing.</li>
-                  <li><strong>Decoding attempts</strong> — sounding out versus guessing from shape.</li>
-                  <li><strong>Rapid naming speed</strong> on a short familiar-item set.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <!-- Bangla -->
-          <div class="switch__panel panel-bn">
-            <div class="activity">
-              <div class="prompt">
-                <p class="prompt__label" lang="bn">প্রতিটি শব্দ জোরে পড়ুন</p>
-                <ul class="prompt__words prompt__words--bn" lang="bn">
-                  <li>কি / কী</li>
-                  <li>বই / বউ</li>
-                  <li>ক্ষ</li>
-                  <li>ন্ত</li>
-                  <li>ম্প</li>
-                </ul>
-                <p class="prompt__note" lang="bn">
-                  কার-চিহ্নের উচ্চারণ, মাত্রা, এবং যুক্তাক্ষর ভাঙার ধরন দেখা হয় —
-                  বাংলা শেখার প্রথম ধাপগুলো যেখানে সবচেয়ে বেশি আটকে যায়।
-                </p>
-                <span class="mock-btn" lang="bn">শোনা শুরু করুন — শুধু প্রিভিউ</span>
-              </div>
-
-              <div class="measure">
-                <h3>What the working version measures</h3>
-                <ul>
-                  <li><strong lang="bn">কার-চিহ্ন</strong> ordering — <span lang="bn">ই-কার</span>, <span lang="bn">ি-কার</span>, <span lang="bn">ু-কার</span> placement errors.</li>
-                  <li><strong>Syllable composition</strong> when a conjunct is broken apart.</li>
-                  <li><strong>Visually similar letters</strong> such as <span lang="bn">ব / র / ক</span> and <span lang="bn">ত / থ</span>.</li>
-                  <li><strong>Pause duration</strong> per syllable and per word.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </fieldset>
-      </section>
-
-      <section class="section">
         <p class="section__label"><b>03</b> Domains covered</p>
         <h2>The check stays short by sampling across five domains.</h2>
+        <p class="section__intro">
+          Each domain contributes a few items rather than a full test, so a session stays
+          under fifteen minutes.
+        </p>
 
         <ol class="domains">
           <li>
@@ -206,10 +364,10 @@
 
         <div class="result">
           <p class="result__tag">Sample indicator summary</p>
-          <h2>Some risk indicators were observed</h2>
+          <h2 class="result__headline">Some risk indicators were observed</h2>
           <ul>
             <li>Slower word-level reading in the English nonsense-word set.</li>
-            <li>Repeated hesitation on Bangla ই-কার and ু-কার marks.</li>
+            <li>Repeated hesitation on Bangla <span lang="bn">ই-কার</span> and <span lang="bn">ু-কার</span> marks.</li>
             <li>Accurate letter naming, with slower rapid naming than age peers.</li>
           </ul>
           <p><strong>Suggested next step:</strong> a short structured practice block on vowel marks and blending, plus a conversation with the school about classroom supports.</p>
@@ -227,7 +385,7 @@
             <p>Preview a personalised practice plan shaped by the indicators above.</p>
           </div>
           <div class="actions actions--tight">
-            <a class="action action--primary" href="therapy.html">
+            <a class="action action--support" href="therapy.html">
               <span class="action__label">Preview learning support</span>
               <span class="action__note">Practice plan &amp; activities</span>
             </a>

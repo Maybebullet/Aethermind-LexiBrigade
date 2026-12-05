@@ -21,9 +21,11 @@ API integration, audio capture, or AI/ML code here.
 
 | File | Purpose |
 | :--- | :--- |
-| `index.html` | Landing page — product framing, five screening domains, five-step journey, free/paid split, SDG alignment |
-| `screening.html` | Free early check — learner setup, bilingual sample activity, domains covered, sample indicator summary |
-| `therapy.html` | Learning support — profile, adaptive vs. manual plan selection, a practice block, parent/teacher reporting |
+| `index.html` | Landing — hero, start button, age bands, the gap, free/paid access, closing choice |
+| `screening.html` | Free early check — five word sets per language, what the check measures, domains covered, sample indicator summary |
+| `how-it-works.html` | The five-step journey in detail, plus what runs underneath each step |
+| `therapy.html` | Learning support — profile selects, adaptive vs. manual plan, a practice block, parent/teacher reporting |
+| `sdg.html` | Impact — SDG 4.a and 4.5 alignment, measurement approach, stated limits |
 | `styles.css` | Shared stylesheet |
 | `.nojekyll` | Tells GitHub Pages to serve the files directly instead of running Jekyll |
 

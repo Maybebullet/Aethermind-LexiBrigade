@@ -1178,3 +1178,328 @@ a {
     scroll-behavior: auto !important;
   }
 }
+
+/* ============================================================
+   Revision: multi-page structure, word sets, forms, impact
+   ============================================================ */
+
+[id] {
+  scroll-margin-top: 96px;
+}
+
+.action--support {
+  background: var(--clay);
+  color: #fff;
+}
+
+.action--support:hover {
+  background: #97431f;
+}
+
+.actions--single {
+  max-width: 340px;
+}
+
+.actions--single .action {
+  padding: 1.05rem 1.35rem;
+}
+
+/* Word-set tabs (screening page) */
+
+.sets {
+  margin: 1.1rem 0 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.sets input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.sets__bar {
+  display: inline-flex;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.sets__bar label {
+  min-width: 2.7rem;
+  padding: 0.42rem 0.9rem;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  background: var(--paper);
+  cursor: pointer;
+  user-select: none;
+}
+
+.sets__bar label + label {
+  border-left: 1px solid var(--ink);
+}
+
+.sets__bar label:hover {
+  color: var(--ink);
+}
+
+.sets input:focus-visible ~ .sets__bar {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+.sets .set {
+  display: none;
+}
+
+#en-set-1:checked ~ .sets__bar label[for="en-set-1"],
+#en-set-2:checked ~ .sets__bar label[for="en-set-2"],
+#en-set-3:checked ~ .sets__bar label[for="en-set-3"],
+#en-set-4:checked ~ .sets__bar label[for="en-set-4"],
+#en-set-5:checked ~ .sets__bar label[for="en-set-5"],
+#bn-set-1:checked ~ .sets__bar label[for="bn-set-1"],
+#bn-set-2:checked ~ .sets__bar label[for="bn-set-2"],
+#bn-set-3:checked ~ .sets__bar label[for="bn-set-3"],
+#bn-set-4:checked ~ .sets__bar label[for="bn-set-4"],
+#bn-set-5:checked ~ .sets__bar label[for="bn-set-5"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+#en-set-1:checked ~ .set--en-1,
+#en-set-2:checked ~ .set--en-2,
+#en-set-3:checked ~ .set--en-3,
+#en-set-4:checked ~ .set--en-4,
+#en-set-5:checked ~ .set--en-5,
+#bn-set-1:checked ~ .set--bn-1,
+#bn-set-2:checked ~ .set--bn-2,
+#bn-set-3:checked ~ .set--bn-3,
+#bn-set-4:checked ~ .set--bn-4,
+#bn-set-5:checked ~ .set--bn-5 {
+  display: block;
+}
+
+.sample {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: clamp(1.2rem, 3vw, 2.6rem);
+  align-items: start;
+}
+
+.result__headline {
+  color: var(--clay);
+}
+
+/* Native select fields (learning support profile) */
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+  margin-top: 1.6rem;
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.form-field {
+  display: block;
+  min-width: 0;
+}
+
+.form-field__label {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 0.35rem;
+}
+
+select {
+  width: 100%;
+  max-width: 22rem;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background-color: var(--paper);
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  padding: 0.5rem 2rem 0.5rem 0.7rem;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2712%27 height=%278%27 viewBox=%270 0 12 8%27%3E%3Cpath d=%27M1 1.5 6 6.5 11 1.5%27 fill=%27none%27 stroke=%27%2316202a%27 stroke-width=%271.5%27 stroke-linecap=%27round%27/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 12px 8px;
+}
+
+select:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+/* How it works: expanded steps */
+
+.steps-detail {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+.steps-detail > li {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  gap: clamp(1rem, 3vw, 2.4rem);
+  padding: 1.8rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.steps-detail > li:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+.steps-detail__num {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--teal);
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.2rem;
+}
+
+.steps-detail h3 {
+  font-size: 1.22rem;
+  margin-bottom: 0.5rem;
+}
+
+.steps-detail p {
+  max-width: 66ch;
+  color: var(--ink-soft);
+}
+
+.steps-detail__note {
+  margin-top: 0.8rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--clay);
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.steps-detail__note strong {
+  color: var(--ink);
+}
+
+/* Impact page: target rows */
+
+.targets {
+  list-style: none;
+  margin: 1.4rem 0 0;
+  padding: 0;
+}
+
+.targets > li {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: clamp(1rem, 3vw, 2rem);
+  padding: 1.6rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.targets > li:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+.targets__code {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--clay);
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.15rem;
+}
+
+.targets h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+
+.targets p {
+  max-width: 66ch;
+  color: var(--ink-soft);
+}
+
+/* Impact page: indicators */
+
+.indicators {
+  list-style: none;
+  margin: 1.2rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.indicators li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.2rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.93rem;
+}
+
+.indicators__meta {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .sample {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .steps-detail > li {
+    grid-template-columns: 3rem 1fr;
+    gap: 0.9rem;
+  }
+
+  .targets > li {
+    grid-template-columns: 3.2rem 1fr;
+    gap: 0.9rem;
+  }
+
+  .indicators li {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+}
+
+/* Inline Bengali sizing inside running text */
+
+p span[lang="bn"],
+li span[lang="bn"] {
+  font-size: 1.2em;
+  line-height: 1.5;
+}
+
+.cols h3:first-child {
+  margin-top: 1.25rem;
+}
+
+.tile--mark {
+  border-style: dashed;
+  color: var(--ink-soft);
+}
