@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning support — OkkhorSathi</title>
+  <meta name="description" content="Structured, bilingual learning support preview: an adaptive practice plan, guided activities, and progress tracking for families and teachers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap site-head__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">OkkhorSathi</span>
+        <span class="brand__bn" lang="bn">অক্ষরসাথী</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="screening.html">Screening</a>
+        <a href="therapy.html" aria-current="page">Learning support</a>
+        <a href="index.html#journey">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="page-head">
+        <p class="eyebrow">Paid tier · Preview</p>
+        <h1>Support that follows the child, not a fixed worksheet.</h1>
+        <p class="lede">
+          Short, structured practice blocks in Bangla and English. Each block targets the
+          specific marks, sounds, or reading habits the learner is getting stuck on.
+        </p>
+
+        <p class="notice">
+          <strong>Round 1 static preview.</strong> Accounts, saved progress, and live plan
+          generation are not active here. This page shows what the support experience looks
+          like once the product is built.
+        </p>
+      </div>
+
+      <section class="section">
+        <p class="section__label"><b>01</b> Profile</p>
+        <h2>Who the plan is for.</h2>
+
+        <div class="setup">
+          <div>
+            <p class="setup__key">Learner</p>
+            <p class="setup__val">Age 9 <small>Grade 4</small></p>
+          </div>
+          <div>
+            <p class="setup__key">Language focus</p>
+            <p class="setup__val">Bangla and English <small>Equal priority</small></p>
+          </div>
+          <div>
+            <p class="setup__key">Plan</p>
+            <p class="setup__val">Family practice plan <small>4 sessions per week</small></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="section__label"><b>02</b> How the plan is chosen</p>
+        <h2>Two ways to start.</h2>
+        <p class="section__intro">
+          Let the plan follow the screening indicators, or pick a focus area yourself.
+          Both routes lead to the same structured activities.
+        </p>
+
+        <fieldset class="switch">
+          <legend class="visually-hidden">Choose how the practice plan is selected</legend>
+          <input type="radio" name="mode" id="mode-auto" checked />
+          <input type="radio" name="mode" id="mode-manual" />
+
+          <div class="switch__tabs">
+            <label for="mode-auto">Adaptive plan</label>
+            <label for="mode-manual">Choose a focus</label>
+          </div>
+
+          <!-- Adaptive -->
+          <div class="switch__panel panel-auto">
+            <div class="rationale">
+              <h3>Why this plan was suggested</h3>
+              <ol>
+                <li>Screening flagged slower blending on English nonsense words.</li>
+                <li>Bangla vowel marks — <span lang="bn">ই-কার</span> and <span lang="bn">ু-কার</span> — produced repeated hesitation.</li>
+                <li>Letter naming was accurate, so the plan starts at blending rather than letter recognition.</li>
+              </ol>
+            </div>
+
+            <div class="chain">
+              <div class="chain__box">
+                <h4>Signal</h4>
+                <p>Vowel-mark placement and sound blending, in both scripts.</p>
+              </div>
+              <div class="chain__box">
+                <h4>Next block</h4>
+                <p>Multisensory blending: build, read, then write the same syllable.</p>
+              </div>
+            </div>
+
+            <h3 style="margin-top: 1.8rem;">This week</h3>
+            <ol class="week">
+              <li>
+                <span class="week__day">Mon</span>
+                <span>Bangla vowel marks — read and place <span lang="bn">ই-কার</span></span>
+                <span class="week__time">12 min</span>
+              </li>
+              <li>
+                <span class="week__day">Tue</span>
+                <span>English blending with made-up words</span>
+                <span class="week__time">12 min</span>
+              </li>
+              <li>
+                <span class="week__day">Thu</span>
+                <span>Conjunct consonants — break and rebuild</span>
+                <span class="week__time">15 min</span>
+              </li>
+              <li>
+                <span class="week__day">Sat</span>
+                <span>Short reading passage, timed once</span>
+                <span class="week__time">10 min</span>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Manual -->
+          <div class="switch__panel panel-manual">
+            <p class="section__intro" style="margin-top: 0;">
+              Focus areas a parent or teacher can choose directly. Each one is a structured
+              sequence, not a one-off worksheet.
+            </p>
+
+            <ol class="tracks">
+              <li>
+                <span class="tracks__num">01</span>
+                <span>Letter–sound mapping and blending</span>
+                <span class="tracks__meta">English · 6 weeks</span>
+              </li>
+              <li>
+                <span class="tracks__num">02</span>
+                <span lang="bn">বাংলা কার-চিহ্ন ও যুক্তাক্ষর</span>
+                <span class="tracks__meta">Bangla · 6 weeks</span>
+              </li>
+              <li>
+                <span class="tracks__num">03</span>
+                <span>Multisensory tracing and dictation</span>
+                <span class="tracks__meta">Both · ongoing</span>
+              </li>
+              <li>
+                <span class="tracks__num">04</span>
+                <span>Reading fluency and pacing</span>
+                <span class="tracks__meta">Both · 4 weeks</span>
+              </li>
+            </ol>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="section">
+        <p class="section__label"><b>03</b> A practice block</p>
+        <h2>Build it, read it, write it.</h2>
+        <p class="section__intro">
+          The same syllable is handled three ways so the pattern sticks through sound,
+          sight, and hand movement.
+        </p>
+
+        <div class="cols">
+          <div>
+            <h3>English blending</h3>
+            <div class="tiles">
+              <span class="tile">bl</span>
+              <span class="tile--eq">+</span>
+              <span class="tile">a</span>
+              <span class="tile--eq">+</span>
+              <span class="tile">p</span>
+              <span class="tile--eq">=</span>
+              <span class="tile tile--out">blap</span>
+            </div>
+            <p class="tiles__caption">
+              Say each part, then slide them together. Repeat with <em>dreb</em>, <em>quib</em>, <em>flim</em>.
+            </p>
+          </div>
+
+          <div>
+            <h3 lang="bn">বাংলা যুক্তাক্ষর</h3>
+            <div class="tiles">
+              <span class="tile tile--bn" lang="bn">ক</span>
+              <span class="tile--eq">+</span>
+              <span class="tile tile--bn" lang="bn">ি</span>
+              <span class="tile--eq">=</span>
+              <span class="tile tile--out tile--bn" lang="bn">কি</span>
+            </div>
+            <p class="tiles__caption" lang="bn">
+              একই ধ্বনি শুনে, দেখে, এবং হাতে লিখে অনুশীলন করা হয় — তিন ইন্দ্রিয় একসাথে।
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="section__label"><b>04</b> For parents and teachers</p>
+        <h2>Progress you can actually read.</h2>
+        <p class="section__intro">
+          No dashboards full of scores. A short weekly note: what was practised, what moved,
+          and what to try next.
+        </p>
+
+        <div class="cols">
+          <div>
+            <h3>Weekly summary</h3>
+            <p>
+              A plain-language note on completed sessions, the specific marks or sounds
+              practised, and one thing to watch for in the coming week.
+            </p>
+          </div>
+          <div>
+            <h3>Classroom handover</h3>
+            <p>
+              A one-page summary a teacher can use: current focus, useful prompts, and
+              reasonable adjustments for reading aloud and timed tasks.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="closing__inner">
+          <div>
+            <h2>Support is the second step.</h2>
+            <p>If you have not checked yet, the free screening comes first.</p>
+          </div>
+          <div class="actions actions--tight">
+            <a class="action action--quiet" href="screening.html">
+              <span class="action__label">Go to the free check</span>
+              <span class="action__note">Bangla and English</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap site-foot__inner">
+      <div>
+        <p class="site-foot__brand">OkkhorSathi <span lang="bn">অক্ষরসাথী</span></p>
+        <p>Learning support is not a substitute for professional assessment or medical care.</p>
+      </div>
+      <div class="site-foot__meta">
+        <p>Team LexiBrigade · Aethermind 2026</p>
+        <p>Round 1 static frontend prototype · MIT licensed</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

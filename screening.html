@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free early check — OkkhorSathi</title>
+  <meta name="description" content="A free, age-adaptive dyslexia risk screening preview in Bangla and English. Non-diagnostic indicator summary with recommended next steps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap site-head__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">OkkhorSathi</span>
+        <span class="brand__bn" lang="bn">অক্ষরসাথী</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="screening.html" aria-current="page">Screening</a>
+        <a href="therapy.html">Learning support</a>
+        <a href="index.html#journey">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="page-head">
+        <p class="eyebrow">Free · No account needed to preview</p>
+        <h1>A short check, pitched to the learner's age.</h1>
+        <p class="lede">
+          Five activity domains, chosen for the child's age band and language.
+          The result is an indicator summary — a starting point for a conversation,
+          not a label.
+        </p>
+
+        <p class="notice">
+          <strong>Round 1 static preview.</strong> This screen does not record audio,
+          measure pauses, or run any analysis. It shows the structure and flow of the
+          screening experience that ships in the build phase.
+        </p>
+
+        <ol class="stepper" aria-label="Screening journey">
+          <li>Register</li>
+          <li>Select</li>
+          <li class="is-current">Screen</li>
+          <li>Understand</li>
+          <li>Support</li>
+        </ol>
+      </div>
+
+      <section class="section">
+        <p class="section__label"><b>01</b> Learner setup</p>
+        <h2>Age and language shape the activity set.</h2>
+
+        <div class="setup">
+          <div>
+            <p class="setup__key">Age band</p>
+            <p class="setup__val">8–12 <small>Developing literacy</small></p>
+          </div>
+          <div>
+            <p class="setup__key">Language</p>
+            <p class="setup__val">Bangla and English <small>Equal priority</small></p>
+          </div>
+          <div>
+            <p class="setup__key">Setting</p>
+            <p class="setup__val">Home <small>Parent-guided</small></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="section__label"><b>02</b> Sample activity</p>
+        <h2>Read aloud, then look at what the full version measures.</h2>
+        <p class="section__intro">
+          Switch between the Bangla and English sets. Both are treated with equal weight in
+          the screening profile.
+        </p>
+
+        <fieldset class="switch">
+          <legend class="visually-hidden">Choose the activity language</legend>
+          <input type="radio" name="lang" id="lang-en" checked />
+          <input type="radio" name="lang" id="lang-bn" />
+
+          <div class="switch__tabs">
+            <label for="lang-en">English set</label>
+            <label for="lang-bn" lang="bn">বাংলা সেট</label>
+          </div>
+
+          <!-- English -->
+          <div class="switch__panel panel-en">
+            <div class="activity">
+              <div class="prompt">
+                <p class="prompt__label">Read each word aloud</p>
+                <ul class="prompt__words">
+                  <li>blap</li>
+                  <li>dreb</li>
+                  <li>pob</li>
+                  <li>quib</li>
+                  <li>flim</li>
+                </ul>
+                <p class="prompt__note">
+                  These are made-up words. A child cannot rely on memory here, so the
+                  activity shows how letter–sound rules are actually applied.
+                </p>
+                <span class="mock-btn">Start listening — preview only</span>
+              </div>
+
+              <div class="measure">
+                <h3>What the working version measures</h3>
+                <ul>
+                  <li><strong>Word-level pause duration</strong> between attempts and within a word.</li>
+                  <li><strong>Letter reversals</strong> such as b/d and p/q mixing.</li>
+                  <li><strong>Decoding attempts</strong> — sounding out versus guessing from shape.</li>
+                  <li><strong>Rapid naming speed</strong> on a short familiar-item set.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bangla -->
+          <div class="switch__panel panel-bn">
+            <div class="activity">
+              <div class="prompt">
+                <p class="prompt__label" lang="bn">প্রতিটি শব্দ জোরে পড়ুন</p>
+                <ul class="prompt__words prompt__words--bn" lang="bn">
+                  <li>কি / কী</li>
+                  <li>বই / বউ</li>
+                  <li>ক্ষ</li>
+                  <li>ন্ত</li>
+                  <li>ম্প</li>
+                </ul>
+                <p class="prompt__note" lang="bn">
+                  কার-চিহ্নের উচ্চারণ, মাত্রা, এবং যুক্তাক্ষর ভাঙার ধরন দেখা হয় —
+                  বাংলা শেখার প্রথম ধাপগুলো যেখানে সবচেয়ে বেশি আটকে যায়।
+                </p>
+                <span class="mock-btn" lang="bn">শোনা শুরু করুন — শুধু প্রিভিউ</span>
+              </div>
+
+              <div class="measure">
+                <h3>What the working version measures</h3>
+                <ul>
+                  <li><strong lang="bn">কার-চিহ্ন</strong> ordering — <span lang="bn">ই-কার</span>, <span lang="bn">ি-কার</span>, <span lang="bn">ু-কার</span> placement errors.</li>
+                  <li><strong>Syllable composition</strong> when a conjunct is broken apart.</li>
+                  <li><strong>Visually similar letters</strong> such as <span lang="bn">ব / র / ক</span> and <span lang="bn">ত / থ</span>.</li>
+                  <li><strong>Pause duration</strong> per syllable and per word.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="section">
+        <p class="section__label"><b>03</b> Domains covered</p>
+        <h2>The check stays short by sampling across five domains.</h2>
+
+        <ol class="domains">
+          <li>
+            <span class="domains__num">01</span>
+            <div>
+              <h3>Background &amp; family history</h3>
+              <p>A short parent or teacher questionnaire on speech, language, and reading history.</p>
+            </div>
+          </li>
+          <li>
+            <span class="domains__num">02</span>
+            <div>
+              <h3>Phonological awareness</h3>
+              <p>Rhyme, blending, and sound separation tasks — in Bangla and in English.</p>
+            </div>
+          </li>
+          <li>
+            <span class="domains__num">03</span>
+            <div>
+              <h3>Letter–sound knowledge</h3>
+              <p>Letter naming and sound matching, including conjunct consonants in Bangla.</p>
+            </div>
+          </li>
+          <li>
+            <span class="domains__num">04</span>
+            <div>
+              <h3>Rapid naming (RAN)</h3>
+              <p>Timed naming of familiar items — letters, numbers, colours, pictures.</p>
+            </div>
+          </li>
+          <li>
+            <span class="domains__num">05</span>
+            <div>
+              <h3>Reading, spelling &amp; memory</h3>
+              <p>Decoding, spelling, fluency, and a short working-memory task.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <p class="section__label"><b>04</b> What a parent sees</p>
+        <h2>An indicator summary, written in plain language.</h2>
+        <p class="section__intro">
+          The sample below is illustrative. In the working product it is generated from the
+          learner's own responses, with each domain reported separately.
+        </p>
+
+        <div class="result">
+          <p class="result__tag">Sample indicator summary</p>
+          <h2>Some risk indicators were observed</h2>
+          <ul>
+            <li>Slower word-level reading in the English nonsense-word set.</li>
+            <li>Repeated hesitation on Bangla ই-কার and ু-কার marks.</li>
+            <li>Accurate letter naming, with slower rapid naming than age peers.</li>
+          </ul>
+          <p><strong>Suggested next step:</strong> a short structured practice block on vowel marks and blending, plus a conversation with the school about classroom supports.</p>
+          <p class="disclaimer">
+            Screening is not a diagnosis. OkkhorSathi reports possible risk indicators only.
+            If concerns continue, families should seek assessment from a qualified professional.
+          </p>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="closing__inner">
+          <div>
+            <h2>Continue to learning support.</h2>
+            <p>Preview a personalised practice plan shaped by the indicators above.</p>
+          </div>
+          <div class="actions actions--tight">
+            <a class="action action--primary" href="therapy.html">
+              <span class="action__label">Preview learning support</span>
+              <span class="action__note">Practice plan &amp; activities</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap site-foot__inner">
+      <div>
+        <p class="site-foot__brand">OkkhorSathi <span lang="bn">অক্ষরসাথী</span></p>
+        <p>Screening is not a diagnosis. Results should guide families towards appropriate professional assessment when needed.</p>
+      </div>
+      <div class="site-foot__meta">
+        <p>Team LexiBrigade · Aethermind 2026</p>
+        <p>Round 1 static frontend prototype · MIT licensed</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

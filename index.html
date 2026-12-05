@@ -3,25 +3,281 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GitHub Pages Test</title>
-  <style>
-    body {
-      margin: 0;
-      height: 100vh;
-      display: grid;
-      place-items: center;
-      background: #9e9e9e;
-      font-family: Arial, sans-serif;
-    }
-    h1 {
-      font-size: clamp(2rem, 8vw, 6rem);
-      margin: 0;
-      text-align: center;
-      color: #111;
-    }
-  </style>
+  <title>OkkhorSathi — Early dyslexia risk screening &amp; learning support</title>
+  <meta name="description" content="OkkhorSathi by Team LexiBrigade. A free, age-adaptive reading check in Bangla and English, with learning support for families and teachers in Bangladesh. Round 1 static prototype." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>Github pages index test</h1>
+  <header class="site-head">
+    <div class="wrap site-head__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">OkkhorSathi</span>
+        <span class="brand__bn" lang="bn">অক্ষরসাথী</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="screening.html">Screening</a>
+        <a href="therapy.html">Learning support</a>
+        <a href="index.html#journey">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Free early reading check · Bangla and English</p>
+        <h1>Spot the signs.<br /><em>Unlock the potential.</em></h1>
+        <p class="lede">
+          OkkhorSathi is an early dyslexia risk screening and learning support companion
+          for families, teachers, and learners in Bangladesh — age-adaptive, bilingual,
+          and clear about what comes next.
+        </p>
+
+        <div class="actions">
+          <a class="action action--primary" href="screening.html">
+            <span class="action__label">Start the free check</span>
+            <span class="action__note">Age-adaptive activities · no diagnosis</span>
+          </a>
+          <a class="action action--quiet" href="therapy.html">
+            <span class="action__label">Explore learning support</span>
+            <span class="action__note">Personalised practice plans</span>
+          </a>
+        </div>
+
+        <dl class="age-strip">
+          <div>
+            <dt>4–7</dt>
+            <dd>Pre-reading skills</dd>
+          </div>
+          <div>
+            <dt>8–12</dt>
+            <dd>Developing literacy</dd>
+          </div>
+          <div>
+            <dt>13+</dt>
+            <dd>Persistent difficulties</dd>
+          </div>
+        </dl>
+
+        <p class="proto-note">
+          <strong>Round 1 static prototype.</strong> Pages and screens preview the product.
+          Nothing is recorded, stored, or analysed on this site.
+        </p>
+      </div>
+    </section>
+
+    <!-- The gap -->
+    <section class="section">
+      <div class="wrap gap">
+        <div>
+          <p class="section__label"><b>01</b> The gap</p>
+          <h2>A reading struggle should not go unnoticed.</h2>
+          <p>
+            Children have different learning needs, yet early signs of dyslexia are often
+            missed or read as a lack of effort. Reading and spelling difficulties then follow
+            a child into the classroom and quietly erode confidence.
+          </p>
+          <p>
+            Recognition is usually the missing first step. Families and teachers need a
+            low-pressure way to notice possible signs, understand what they mean, and know
+            where to go next — in the language the child actually reads.
+          </p>
+        </div>
+        <aside class="gap__aside">
+          <p>
+            Accessible, age-appropriate screening guidance is still hard to find outside a
+            handful of cities and clinics.
+          </p>
+          <p class="gap__aside-tail">OkkhorSathi makes that first step approachable.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Domains -->
+    <section class="section">
+      <div class="wrap">
+        <p class="section__label"><b>02</b> What the check looks at</p>
+        <h2>Five domains, matched to the learner's age.</h2>
+        <p class="section__intro">
+          Activities and questions are selected for the learner's age and stage of development,
+          so the check stays short and appropriately pitched.
+        </p>
+
+        <ol class="domains">
+          <li>
+            <span class="domains__num">01</span>
+            <div>
+              <h3>Background &amp; family history</h3>
+              <p>Speech and language history, family reading difficulties, and reading-related frustration.</p>
+            </div>
+          </li>
+          <li>
+            <span class="domains__num">02</span>
+            <div>
+              <h3>Phonological awareness</h3>
+              <p>Rhyming, blending sounds, and breaking words into individual sounds.</p>
+            </div>
+          </li>
+          <li>
+            <span class="domains__num">03</span>
+            <div>
+              <h3>Letter–sound knowledge</h3>
+              <p>Recognising letters and connecting letters with their sounds, in Bangla and English.</p>
+            </div>
+          </li>
+          <li>
+            <span class="domains__num">04</span>
+            <div>
+              <h3>Rapid naming (RAN)</h3>
+              <p>Naming familiar letters, numbers, colours, or pictures accurately and quickly.</p>
+            </div>
+          </li>
+          <li>
+            <span class="domains__num">05</span>
+            <div>
+              <h3>Reading, spelling &amp; memory</h3>
+              <p>Age-appropriate decoding, spelling, reading fluency, and working memory.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Journey -->
+    <section class="section" id="journey">
+      <div class="wrap">
+        <p class="section__label"><b>03</b> The journey</p>
+        <h2>From a first check to continued support.</h2>
+        <p class="section__intro">
+          A simple path for parents, teachers, and learners — five steps, no jargon.
+        </p>
+
+        <ol class="journey">
+          <li>
+            <span class="journey__num">1</span>
+            <h3>Register</h3>
+            <p>Parent or teacher creates a profile.</p>
+          </li>
+          <li>
+            <span class="journey__num">2</span>
+            <h3>Select</h3>
+            <p>Choose age, grade, and language.</p>
+          </li>
+          <li>
+            <span class="journey__num">3</span>
+            <h3>Screen</h3>
+            <p>Complete age-appropriate activities.</p>
+          </li>
+          <li>
+            <span class="journey__num">4</span>
+            <h3>Understand</h3>
+            <p>View a non-diagnostic indicator summary.</p>
+          </li>
+          <li>
+            <span class="journey__num">5</span>
+            <h3>Support</h3>
+            <p>Get guidance and learning support.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Access -->
+    <section class="section">
+      <div class="wrap">
+        <p class="section__label"><b>04</b> Access</p>
+        <h2>Free awareness. Paid support.</h2>
+        <p class="section__intro">
+          Screening stays free so cost never stands between a child and a first answer.
+          Ongoing support is what sustains the service.
+        </p>
+
+        <div class="plans">
+          <div class="plan">
+            <p class="plan__tag">Free</p>
+            <h3>Early awareness</h3>
+            <ul>
+              <li>Age-adaptive screening activities</li>
+              <li>Possible risk-indicator summary</li>
+              <li>Recommended next steps</li>
+            </ul>
+          </div>
+          <div class="plan plan--paid">
+            <p class="plan__tag">Paid</p>
+            <h3>Ongoing learning support</h3>
+            <ul>
+              <li>Personalised practice plans</li>
+              <li>Guided reading activities</li>
+              <li>Progress tracking</li>
+              <li>Parent and teacher resources</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="plans__foot">
+          Schools and learning centres can license support seats for groups of learners.
+        </p>
+      </div>
+    </section>
+
+    <!-- SDG -->
+    <section class="section">
+      <div class="wrap sdg">
+        <div class="sdg__mark" aria-hidden="true">
+          <span class="sdg__num">4</span>
+          <span class="sdg__cap">SDG 4<br />Quality education</span>
+        </div>
+        <div>
+          <p class="section__label"><b>05</b> Impact</p>
+          <h2>Built for more inclusive classrooms.</h2>
+          <p>
+            <strong>Primary alignment — SDG 4.a.</strong> Contributes to more inclusive learning
+            environments through early awareness, accessible screening guidance, and learning support.
+          </p>
+          <p>
+            <strong>Secondary alignment — SDG 4.5.</strong> Supports more equitable access to early
+            screening guidance and learning resources for children with potential learning difficulties.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="closing">
+      <div class="wrap closing__inner">
+        <div>
+          <h2>Start with the free check.</h2>
+          <p>Two short pathways: understand possible signs, or go straight to structured support.</p>
+        </div>
+        <div class="actions actions--tight">
+          <a class="action action--primary" href="screening.html">
+            <span class="action__label">Free early check</span>
+            <span class="action__note">Bangla and English</span>
+          </a>
+          <a class="action action--quiet" href="therapy.html">
+            <span class="action__label">Learning support</span>
+            <span class="action__note">Preview a practice plan</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap site-foot__inner">
+      <div>
+        <p class="site-foot__brand">OkkhorSathi <span lang="bn">অক্ষরসাথী</span></p>
+        <p>Screening is not a diagnosis. Results should guide families towards appropriate professional assessment when needed.</p>
+      </div>
+      <div class="site-foot__meta">
+        <p>Team LexiBrigade · Aethermind 2026</p>
+        <p>Round 1 static frontend prototype · MIT licensed</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
